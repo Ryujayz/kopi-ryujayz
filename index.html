@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kopi Ryujayz — Kedai Kopi, Minuman &amp; Camilan di Kota Tangerang</title>
+  <meta name="description" content="Kopi Ryujayz, kedai kopi, minuman, dan camilan hangat dengan harga ramah kantong di Kota Tangerang. Buka setiap hari 09.00 – 22.00 WIB.">
+  <meta name="theme-color" content="#FAF6F0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232C1A12'/%3E%3Cpath d='M18 26h24v8a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10v-8z' fill='none' stroke='%23FAF6F0' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M42 28h3a5 5 0 0 1 0 10h-3' fill='none' stroke='%23FAF6F0' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Kopi Ryujayz — kembali ke atas">
+        <svg class="icon brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v2M12 3v2"/><path d="M3 21h15"/></svg>
+        <span class="brand-text">Kopi Ryujayz</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link" data-section="home">Home</a>
+        <a href="#tentang" class="nav-link" data-section="tentang">Tentang Kami</a>
+        <a href="#produk" class="nav-link" data-section="produk">Produk</a>
+        <a href="#galeri" class="nav-link" data-section="galeri">Galeri</a>
+        <a href="#lokasi" class="nav-link" data-section="lokasi">Lokasi</a>
+        <a href="#kontak" class="nav-link" data-section="kontak">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#kontak" class="btn btn-primary btn-sm">Hubungi Kami</a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNav">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HOME / HERO ========== -->
+    <section id="home" class="section section-main hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="pill-badge">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Kopi Ryujayz • Kota Tangerang
+            </span>
+            <h1>Seduhan Kopi Lokal, Hangat di Setiap Sudut Ryujayz</h1>
+            <p class="lead">Nikmati Es Kopi Susu Ryujayz racikan harian, minuman non-kopi segar, dan pastry hangat dengan harga ramah kantong di Kota Tangerang.</p>
+            <div class="hero-buttons">
+              <a href="#produk" class="btn btn-primary">Lihat Menu</a>
+              <a href="#lokasi" class="btn btn-outline">Info Lokasi</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="https://images.pexels.com/photos/459489/pexels-photo-459489.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1000&amp;h=800" alt="Secangkir latte art hangat di atas meja kayu" width="1000" height="800" onerror="imgFallback(this)">
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="icon-circle">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="6" ry="9" transform="rotate(35 12 12)"/><path d="M8.5 16.5c3.5-2 5.5-5 7-9"/></svg>
+            </span>
+            <div>
+              <h3>Biji Kopi Lokal Pilihan</h3>
+              <p>Biji kopi pilihan Nusantara dengan profil sangrai seimbang.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="icon-circle">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 15a2.8 2.8 0 0 0 2.5 2"/></svg>
+            </span>
+            <div>
+              <h3>Seduh Segar Setiap Pesanan</h3>
+              <p>Racikan fresh setiap hari, diseduh langsung saat pesanan masuk.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="icon-circle">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/><path d="M3 8l2.5-3.5h11"/><circle cx="16.5" cy="14" r="1.2"/></svg>
+            </span>
+            <div>
+              <h3>Harga Ramah Kantong</h3>
+              <p>Menu nikmat mulai Rp12.000, pas untuk mahasiswa dan pekerja.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TENTANG KAMI ========== -->
+    <section id="tentang" class="section section-alt about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="https://images.pexels.com/photos/15138582/pexels-photo-15138582.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1000&amp;h=800" alt="Barista menyeduh kopi dengan teknik manual brew V60 menggunakan teko leher angsa" width="1000" height="800" loading="lazy" onerror="imgFallback(this)">
+        </div>
+        <div class="about-text">
+          <h2>Tentang Kopi Ryujayz</h2>
+          <p>Berdiri sejak 2023 di Kota Tangerang, Kopi Ryujayz hadir sebagai ruang singgah yang hangat dan nyaman bagi mahasiswa maupun pekerja. Kami meracik kopi lokal pilihan, minuman non-kopi yang menyegarkan, serta camilan dan pastry hangat yang menemani waktu santai.</p>
+          <p>Baik untuk nongkrong bersama teman, berdiskusi, atau mengerjakan tugas, setiap sudut kedai kami dirancang agar kamu betah berlama-lama dengan secangkir seduhan favorit.</p>
+          <div class="hours-pill">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Setiap Hari: 09.00 – 22.00 WIB</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card"><strong>10+</strong><span>Menu Pilihan</span></div>
+            <div class="stat-card"><strong>Sejak 2023</strong><span>Kota Tangerang</span></div>
+            <div class="stat-card"><strong>100%</strong><span>Fresh Brew</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MENU & HARGA ========== -->
+    <section id="produk" class="section section-main products">
+      <div class="container">
+        <div class="products-header">
+          <div class="section-title">
+            <h2>Menu &amp; Harga</h2>
+            <p class="subtitle">Pilihan racikan kopi, minuman segar, dan camilan hangat di Kopi Ryujayz.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter kategori menu" id="filterBar">
+            <button type="button" class="filter-tab active" data-filter="Semua" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-tab" data-filter="Kopi" aria-pressed="false">Kopi</button>
+            <button type="button" class="filter-tab" data-filter="Non-Kopi" aria-pressed="false">Non-Kopi</button>
+            <button type="button" class="filter-tab" data-filter="Makanan &amp; Pastry" aria-pressed="false">Makanan &amp; Pastry</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ========== GALERI ========== -->
+    <section id="galeri" class="section section-alt gallery">
+      <div class="container">
+        <div class="section-title center">
+          <h2>Galeri Kopi Ryujayz</h2>
+          <p class="subtitle">Intip suasana kedai, proses seduh, dan sajian favorit kami.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item" data-index="0" data-caption="Latte art hangat dalam cangkir keramik" data-full="https://images.pexels.com/photos/19252265/pexels-photo-19252265.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1600&amp;h=1100" aria-label="Perbesar foto: latte art hangat dalam cangkir keramik">
+            <img src="https://images.pexels.com/photos/19252265/pexels-photo-19252265.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=700&amp;h=560" alt="Latte art hangat dalam cangkir keramik" width="700" height="560" loading="lazy" onerror="imgFallback(this)">
+            <span class="gallery-overlay"><span class="zoom-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></span></span>
+          </button>
+          <button type="button" class="gallery-item" data-index="1" data-caption="Es kopi susu segar dengan busa susu lembut" data-full="https://images.pexels.com/photos/35028555/pexels-photo-35028555.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1600&amp;h=1100" aria-label="Perbesar foto: es kopi susu segar dengan busa susu lembut">
+            <img src="https://images.pexels.com/photos/35028555/pexels-photo-35028555.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=700&amp;h=560" alt="Es kopi susu segar dengan busa susu lembut di meja kayu" width="700" height="560" loading="lazy" onerror="imgFallback(this)">
+            <span class="gallery-overlay"><span class="zoom-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></span></span>
+          </button>
+          <button type="button" class="gallery-item" data-index="2" data-caption="Butter croissant panggang hangat setiap pagi" data-full="https://images.pexels.com/photos/10165877/pexels-photo-10165877.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1600&amp;h=1100" aria-label="Perbesar foto: butter croissant panggang hangat">
+            <img src="https://images.pexels.com/photos/10165877/pexels-photo-10165877.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=700&amp;h=560" alt="Butter croissant keemasan di atas piring keramik" width="700" height="560" loading="lazy" onerror="imgFallback(this)">
+            <span class="gallery-overlay"><span class="zoom-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></span></span>
+          </button>
+          <button type="button" class="gallery-item" data-index="3" data-caption="Proses seduh manual brew V60 oleh barista" data-full="https://images.pexels.com/photos/19723762/pexels-photo-19723762.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1600&amp;h=1100" aria-label="Perbesar foto: proses seduh manual brew V60">
+            <img src="https://images.pexels.com/photos/19723762/pexels-photo-19723762.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=700&amp;h=560" alt="Tangan barista menuang air panas pada seduhan manual brew V60" width="700" height="560" loading="lazy" onerror="imgFallback(this)">
+            <span class="gallery-overlay"><span class="zoom-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></span></span>
+          </button>
+          <button type="button" class="gallery-item" data-index="4" data-caption="Area duduk nyaman untuk bersantai dan mengerjakan tugas" data-full="https://images.pexels.com/photos/34393282/pexels-photo-34393282.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1600&amp;h=1100" aria-label="Perbesar foto: area duduk nyaman">
+            <img src="https://images.pexels.com/photos/34393282/pexels-photo-34393282.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=700&amp;h=560" alt="Area duduk kedai yang nyaman dengan furnitur kayu dan pencahayaan hangat" width="700" height="560" loading="lazy" onerror="imgFallback(this)">
+            <span class="gallery-overlay"><span class="zoom-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></span></span>
+          </button>
+          <button type="button" class="gallery-item" data-index="5" data-caption="Sudut bar kopi tempat setiap racikan dibuat" data-full="https://images.pexels.com/photos/15801126/pexels-photo-15801126.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1600&amp;h=1100" aria-label="Perbesar foto: sudut bar kopi">
+            <img src="https://images.pexels.com/photos/15801126/pexels-photo-15801126.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=700&amp;h=560" alt="Sudut bar kopi dengan mesin espresso dan penggiling biji kopi" width="700" height="560" loading="lazy" onerror="imgFallback(this)">
+            <span class="gallery-overlay"><span class="zoom-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOKASI ========== -->
+    <section id="lokasi" class="section section-main location">
+      <div class="container">
+        <div class="section-title">
+          <h2>Kunjungi Kedai Kami</h2>
+          <p class="subtitle">Mampir dan rasakan hangatnya suasana Kopi Ryujayz secara langsung.</p>
+        </div>
+        <div class="location-grid">
+          <div class="info-card location-card">
+            <ul class="info-list">
+              <li>
+                <span class="icon-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <div>
+                  <span class="info-label">Alamat</span>
+                  <p class="info-value">Jl. Perintis Kemerdekaan No. 45, Babakan, Kota Tangerang, Banten 15118</p>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div>
+                  <span class="info-label">Jam Operasional</span>
+                  <p class="info-value">Setiap Hari, 09.00 – 22.00 WIB</p>
+                </div>
+              </li>
+            </ul>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Perintis+Kemerdekaan+No.+45+Babakan+Kota+Tangerang" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-block">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+              Buka di Google Maps
+            </a>
+          </div>
+          <div class="map-wrap">
+            <iframe src="https://maps.google.com/maps?q=Jl.+Perintis+Kemerdekaan+No.+45,+Babakan,+Kota+Tangerang&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="Lokasi Kopi Ryujayz Kota Tangerang" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== KONTAK ========== -->
+    <section id="kontak" class="section section-alt contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Kontak &amp; Informasi Pemesanan</h2>
+          <p class="subtitle">Hubungi kami atau kirim pesan untuk menanyakan ketersediaan menu dan tempat.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="info-card contact-info">
+            <ul class="info-list">
+              <li>
+                <span class="icon-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+                <div>
+                  <span class="info-label">Telepon</span>
+                  <span class="info-value strong">067-6767-666</span>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span>
+                <div>
+                  <span class="info-label">Instagram</span>
+                  <a class="info-value strong link" href="https://instagram.com/ryujayzz" target="_blank" rel="noopener noreferrer">@ryujayzz</a>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+                <div>
+                  <span class="info-label">Email</span>
+                  <span class="info-value strong">rakadell33@gmail.com</span>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div>
+                  <span class="info-label">Jam Buka</span>
+                  <span class="info-value strong">Setiap Hari, 09.00 – 22.00 WIB</span>
+                </div>
+              </li>
+            </ul>
+            <p class="contact-note">Untuk pemesanan langsung, silakan kunjungi kedai atau isi formulir pesan di samping.</p>
+          </div>
+
+          <div class="info-card form-card">
+            <div class="success-box" id="successBox" role="status" aria-live="polite" hidden></div>
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" autocomplete="name" required>
+                <p class="field-error" id="namaError" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="pesan">Menu yang Diminati / Pesan</label>
+                <textarea id="pesan" name="pesan" rows="4" placeholder="Contoh: 2 Es Kopi Susu Ryujayz &amp; 1 Butter Croissant" required></textarea>
+                <p class="field-error" id="pesanError" role="alert"></p>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v2M12 3v2"/><path d="M3 21h15"/></svg>
+            <span>Kopi Ryujayz</span>
+          </a>
+          <p>Seduhan kopi lokal artisan, minuman segar, dan pastry hangat di Kota Tangerang sejak 2023.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul class="footer-links two-col">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informasi Kontak</h4>
+          <ul class="footer-links">
+            <li>Instagram: <a href="https://instagram.com/ryujayzz" target="_blank" rel="noopener noreferrer">@ryujayzz</a></li>
+            <li>Email: <span class="break">rakadell33@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Kopi Ryujayz. All rights reserved.</span>
+        <span>Kota Tangerang, Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto galeri" aria-hidden="true">
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Tutup (Esc)">×</button>
+    <div class="lb-stage" id="lbStage">
+      <figure class="lb-figure">
+        <img id="lbImg" src="" alt="">
+        <figcaption id="lbCaption"></figcaption>
+      </figure>
+    </div>
+    <div class="lb-controls">
+      <button type="button" class="lb-btn lb-nav" id="lbPrev" aria-label="Foto sebelumnya">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> <span>Prev</span>
+      </button>
+      <button type="button" class="lb-btn lb-nav" id="lbNext" aria-label="Foto berikutnya">
+        <span>Next</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
